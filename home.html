@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numerical Analysis Solver</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .home-container {
+            text-align: center;
+            padding: 60px;
+        }
+
+        .option-card {
+            background: #f8f9fa;
+            padding: 40px;
+            margin: 20px;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .option-card:hover {
+            transform: translateY(-5px);
+            background: #e3f2fd;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>📊 Numerical Analysis Solver</h1>
+        <p>Select what you want to solve</p>
+    </div>
+
+    <div class="home-container">
+
+        <div class="option-card" onclick="goToNonLinear()">
+            <h2>Non-Linear Equation</h2>
+            <p>Bisection, Newton, Secant, Fixed Point</p>
+        </div>
+
+        <div class="option-card" onclick="goToLinear()">
+            <h2>System of Linear Equations</h2>
+            <p>Gauss Jordan, Cramer's Rule, LU Decomposition</p>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function goToNonLinear() {
+    window.location.href = "index.html";
+}
+
+function goToLinear() {
+    window.location.href = "matrix.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numerical Root Finding Methods</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔢 Numerical Root Finding</h1>
+            <p>Find roots using Bisection, False Position, Newton, Secant, and Fixed Point methods</p>
+        </div>
+
+        <div class="content">
+            <div class="input-group">
+                <label for="equation">Enter the equation f(x) = 0:</label>
+                <textarea id="equation" rows="3" placeholder="e.g., x^2-4 or sin(x)-x/2 or x^3-2*x+1">x^2-4</textarea>
+                <small>Supported: x, sin(x), cos(x), tan(x), exp(x), log(x), sqrt(x), ^ for power, +, -, *, /, parentheses</small>
+            </div>
+
+            <div class="input-group">
+                <label for="method">Select Method:</label>
+                <select id="method" onchange="updateParameters()">
+                    <option value="bisection">Bisection Method</option>
+                    <option value="falsePosition">False Position (Regula Falsi)</option>
+                    <option value="newton">Newton-Raphson Method</option>
+                    <option value="secant">Secant Method</option>
+                    <option value="fixedPoint">Fixed Point Iteration</option>
+                </select>
+            </div>
+
+            <div id="parameters-container">
+                <!-- Dynamic parameters will be inserted here -->
+            </div>
+
+            <div class="input-group">
+                <label>Stopping Criteria:</label>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="iterations" name="criteria" value="iterations" checked>
+                        <label for="iterations">Max Iterations</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="error" name="criteria" value="error">
+                        <label for="error">Stopping Error</label>
+                    </div>
+                </div>
+                <input type="number" id="stopValue" value="10" step="any" style="margin-top: 15px;">
+            </div>
+
+            <button class="btn" onclick="solve()">Solve</button>
+
+            <div id="results" class="results"></div>
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>

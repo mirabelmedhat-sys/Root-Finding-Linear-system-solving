@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linear System Solver</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>📐 Linear Equation Solver</h1>
+        <p>Solve using Gauss Jordan, Cramer's Rule, or LU</p>
+    </div>
+
+    <div class="content">
+
+        <div class="input-group">
+            <label>Number of Variables:</label>
+            <input type="number" id="size" value="3" min="2" max="5">
+            <button class="btn" onclick="generateMatrix()">Generate</button>
+        </div>
+
+        <div id="matrixInputs"></div>
+
+        <div class="input-group">
+            <label>Select Method:</label>
+            <select id="method">
+                <option value="gauss">Gauss Jordan</option>
+                <option value="cramer">Cramer's Rule</option>
+                <option value="lu">LU Decomposition</option>
+            </select>
+        </div>
+
+        <button class="btn" onclick="solve()">Solve</button>
+
+        <div id="result" class="results"></div>
+
+    </div>
+</div>
+
+<script src="/matrix.js"></script>
+</body>
+</html>
